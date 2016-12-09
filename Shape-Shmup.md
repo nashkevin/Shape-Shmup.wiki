@@ -1,5 +1,3 @@
-# Shape Shmup
-
 Welcome to the **Shape Shmup** wiki! You can think of this wiki as a user manual, although there's much more information here than a player needs to play the game.
 
 1. [What is Shape Shmup?](https://github.com/nashkevin/EECS-393-Project/wiki/_new#what-is-shape-shmup)
