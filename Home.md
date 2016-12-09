@@ -30,11 +30,11 @@ The game takes place in a circular arena. When you first join, you will be place
 
 ### Enemies
 
-// to do
+[These are the enemies you'll have to face](https://github.com/nashkevin/EECS-393-Project/wiki/Enemies).
 
 ### Commands
 
-// to do
+[You can also give commands in a simple command-line style](https://github.com/nashkevin/EECS-393-Project/wiki/Commands).
 
 ### Teams
 
