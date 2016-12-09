@@ -1,5 +1,3 @@
-# Enemies
-
 ## Scout
 
 ### Appearance
