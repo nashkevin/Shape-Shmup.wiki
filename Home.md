@@ -28,7 +28,7 @@ When you join the game, you start as an simple triangle at Level 0. You level up
 
 The game takes place in a circular arena. When you first join, you will be placed somewhere on the outer perimeter. Enemies are weakest in this region and become stronger and more densely packed toward the center of the circle. You can tell you're headed in the direction of the center because the background will begin to darken as you approach the center.
 
-### Commands
+### Enemies
 
 // to do
 
