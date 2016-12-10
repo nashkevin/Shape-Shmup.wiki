@@ -27,67 +27,67 @@ The following commands are available to all players.
 ## Help
 The help command is designed to be an introduction to the command interface and displays a helpful message. When you use a brand new command line for the first time, help is usually the first thing you ask for.
 
-### Syntax
+#### Syntax
 `/help [command]`
 
 ## Commands
 Lists all available commands.
 
-### Syntax
+#### Syntax
 `/commands`
 
 ## Clear
 Clears the chat window.
 
-### Syntax
+#### Syntax
 `/clear`
 
 ## Exit
 Disconnects you from the server.
 
-### Aliases
+#### Aliases
 `/quit`
 
-### Syntax
+#### Syntax
 `/exit`
 
 ## Players
 Lists the usernames of everyone playing.
 
-### Aliases
+#### Aliases
 `/who`
 
-### Syntax
+#### Syntax
 `/players`
 
 ## Ping
 Requests a timed response from the server
 
-### Syntax
+#### Syntax
 `/ping`
 
 ## Private Message
 Sends a private message to a player.
 
-### Aliases
+#### Aliases
 `/tell`
 
-### Syntax
+#### Syntax
 `/pm username message`
 
 ## Team
 Displays your current team or that of another player, or assigns you or that player to the given team.
 
-### Syntax
+#### Syntax
 `/team [username] [red|blue]`
 
 ## Where
 Displays your coordinates or the coordinates of another player. 
 
-### Aliases
+#### Aliases
 `/locate`
 
-### Syntax
+#### Syntax
 `/where [username]`
 
 # Debug Commands / cheats
@@ -96,62 +96,62 @@ The following commands aren't intended for normal gameplay, as they can be used 
 ## Bring
 Brings a player to you or to another player or to coordinates.
 
-### Aliases
+#### Aliases
 `/fetch`, `/summon`
 
-### Syntax
+#### Syntax
 `/bring username [username|x y]`
 
 ## Give XP
 Gives a player experience points. If no amount is given, levels the player up by one level.
 
-### Aliases
+#### Aliases
 `/xp`
 
-### Syntax
+#### Syntax
 `/givexp [username] [amount]`
 
 ## Goto
 Sends you to a player or to coordinates.
 
-### Aliases
+#### Aliases
 `/tp`
 
-### Syntax
+#### Syntax
 `/goto [player|x y]`
 
 ## Heal
 Heals a player to full heal or by a given amount.
 
-### Syntax
+#### Syntax
 `/heal [username] [amount]`
 
 ## Kick
 Disconnects another user from the server.
 
-### Syntax
+#### Syntax
 `/kick username`
 
 ## Kill
 Kills a player.
 
-### Syntax
+#### Syntax
 `/kill username`
 
 ## Say
 Sends a message to all connected players. Useful for server announcements.
 
-### Aliases
+#### Aliases
 `/announce`, `/broadcast`
 
-### Syntax
+#### Syntax
 `/say message`
 
 ## Spawn
 Spawns an Agent at your location or given coordinates.
 
-### Aliases
+#### Aliases
 `/create`
 
-### Syntax
+#### Syntax
 `/spawn (Player|Pulsar|Scout) [x y]`
