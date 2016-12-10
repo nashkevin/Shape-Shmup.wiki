@@ -91,6 +91,7 @@ Displays your coordinates or the coordinates of another player.
 `/where [username]`
 
 ## Debug Commands / cheats
+The following commands aren't intended for normal gameplay, as they can be used to gain quite an unfair advantage. However, they are made available for your testing pleasure.
 
 ### Bring
 Brings a player to you or to another player or to coordinates.
