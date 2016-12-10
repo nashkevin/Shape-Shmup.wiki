@@ -11,7 +11,7 @@ Command information can also be accessed in-game. Start by typing `/help`.
  8. [Stats](https://github.com/nashkevin/EECS-393-Project/wiki/Commands/#stats)
  9. [Team](https://github.com/nashkevin/EECS-393-Project/wiki/Commands/#team)
  10. [Where](https://github.com/nashkevin/EECS-393-Project/wiki/Commands/#where)
-2. [Debug Commands / cheats](https://github.com/nashkevin/EECS-393-Project/wiki/Commands/#debug-commands-cheats)
+2. [Debug Commands / cheats](https://github.com/nashkevin/EECS-393-Project/wiki/Commands/#debug-commands--cheats)
  1. [Bring](https://github.com/nashkevin/EECS-393-Project/wiki/Commands/#bring)
  2. [Give XP](https://github.com/nashkevin/EECS-393-Project/wiki/Commands/#give-xp)
  3. [Goto](https://github.com/nashkevin/EECS-393-Project/wiki/Commands/#goto)
