@@ -38,7 +38,7 @@ The game takes place in a circular arena. When you first join, you will be place
 
 ### Teams
 
-// to do
+Team-based multiplayer play is available in the game. There are red and blue teams, and when you enter the game you will be randomly assigned to one of these teams based on the other players already in the game.
 
 ## Who made Shape Shmup?
 
